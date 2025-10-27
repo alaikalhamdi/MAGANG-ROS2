@@ -1,0 +1,8 @@
+source;share/tsim_name/hook/cmake_prefix_path.ps1
+source;share/tsim_name/hook/cmake_prefix_path.dsv
+source;share/tsim_name/hook/cmake_prefix_path.sh
+source;share/tsim_name/local_setup.bash
+source;share/tsim_name/local_setup.dsv
+source;share/tsim_name/local_setup.ps1
+source;share/tsim_name/local_setup.sh
+source;share/tsim_name/local_setup.zsh

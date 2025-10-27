@@ -1,0 +1,11 @@
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/uninstall.dir
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/tsim_name_uninstall.dir
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/velocity_publisher.dir
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/teleport_turtle.dir
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/test.dir
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/edit_cache.dir
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/rebuild_cache.dir
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/list_install_components.dir
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/install.dir
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/install/local.dir
+/home/yuan/ros2_ws/tsim_name/build/tsim_name/CMakeFiles/install/strip.dir
